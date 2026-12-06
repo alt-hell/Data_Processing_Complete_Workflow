@@ -1,0 +1,29 @@
+{
+  "records_before_cleaning": {
+    "users": 300,
+    "sales": 1200,
+    "inventory": 60
+  },
+  "records_after_cleaning": {
+    "final_transactions": 1200
+  },
+  "features_in_final_dataset": 103,
+  "features_created_estimate": 95,
+  "missing_values_before": 57,
+  "missing_values_after": 0,
+  "outlier_detection_before": {
+    "purchase_amount": {
+      "zscore": 3,
+      "iqr": 8
+    },
+    "quantity": {
+      "zscore": 0,
+      "iqr": 0
+    }
+  },
+  "outlier_count_after_iqr_on_key_columns": 0,
+  "final_shape": [
+    1200,
+    103
+  ]
+}
